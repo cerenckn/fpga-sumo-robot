@@ -1,0 +1,45 @@
+// ==========================================
+// SAAT (CLOCK) PİNİ
+// ==========================================
+// Kullandığınız kartın kristal osilatör pinine göre ayarlamalısınız
+IO_LOC "clk" 52;             
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+
+// ==========================================
+// MZ80 RAKİP SENSÖRLERİ (GİRİŞLER)
+// ==========================================
+IO_LOC "mz80_on" 38;
+IO_PORT "mz80_on" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "mz80_sag" 37;
+IO_PORT "mz80_sag" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "mz80_sol" 36;
+IO_PORT "mz80_sol" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "mz80_arka" 39;
+IO_PORT "mz80_arka" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// ==========================================
+// YENİ: ÇİZGİ SENSÖRLERİ (GİRİŞLER)
+// ==========================================
+/* IO_LOC "cizgi_sag" 30;
+IO_PORT "cizgi_sag" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+IO_LOC "cizgi_sol" 29;
+IO_PORT "cizgi_sol" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+*/ 
+// ==========================================
+// MOTOR SÜRÜCÜ ÇIKIŞLARI (L298N / TB6612FNG vb.)
+// ==========================================
+IO_LOC "in1" 25;
+IO_PORT "in1" IO_TYPE=LVCMOS33 DRIVE=8;
+
+IO_LOC "in2" 26;
+IO_PORT "in2" IO_TYPE=LVCMOS33 DRIVE=8;
+
+IO_LOC "in3" 27;
+IO_PORT "in3" IO_TYPE=LVCMOS33 DRIVE=8;
+
+IO_LOC "in4" 28;
+IO_PORT "in4" IO_TYPE=LVCMOS33 DRIVE=8;
